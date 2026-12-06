@@ -1,0 +1,22 @@
+{
+  "note": "The game's own cartridges, built by tools/carts/build_carts.js; not the author's.",
+  "cartridges": [
+    {
+      "id": "long-trail",
+      "title": "Long Trail",
+      "theme": "Ours: an original trail journey. Steer the wagon between three ruts past the rocks; every step west is a mile.",
+      "file": "long-trail.fkc",
+      "type": "game",
+      "bytes": 397,
+      "codeLen": 381,
+      "golden": {
+        "frames": 419,
+        "halted": true,
+        "bad": false,
+        "score": 35,
+        "fbSha": "5a3625eabedf85e7",
+        "lit": 215
+      }
+    }
+  ]
+}

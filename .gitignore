@@ -1,0 +1,29 @@
+# Read-only reference repositories (nested git clones — never tracked by dys2d)
+/dysnomia-game/
+
+# Internal agent orientation, session prompts & dev design logs (excluded from public repo)
+AGENTS.md
+NEXT_SESSION_PROMPT.md
+docs/
+
+# Dependencies & builds
+node_modules/
+app/node_modules/
+app/dist/
+app/.vite/
+
+# Local secrets (NEVER commit)
+.env
+.env.*
+app/.env
+app/.env.*
+!.env.example
+!app/.env.example
+
+# Tests, logs, scratch & OS noise
+test-results/
+playwright-report/
+runs/
+*.log
+.DS_Store
+Thumbs.db

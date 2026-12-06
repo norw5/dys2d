@@ -1,0 +1,2007 @@
+{
+ "source": "entropy-ai-pulse atropa/nonukes_pools.json (target_group NoNukes), 2026-12-01; filtered to plain-Latin symbols, with an editorial blocklist",
+ "cards": [
+  {
+   "symbol": "P00P",
+   "name": "p00p",
+   "version": "V2",
+   "pool": "0x002c202cc52d09ba52f844839e4e3ffc027b4167",
+   "token": "0xffb9ec6d3e2d28f89f1f87ec9b147ff43f35604d"
+  },
+  {
+   "symbol": "WBTC",
+   "name": "Wrapped Big Titty Coin",
+   "version": "V1",
+   "pool": "0x01cddbf9d8748efa257adcc9678693663f63d653",
+   "token": "0xcfadedd1af3b8daf4fb584a4589c86f00aa52294"
+  },
+  {
+   "symbol": "doubleDDaDD",
+   "name": "tits 2",
+   "version": "V1",
+   "pool": "0x02f0c2f6f47e1770ee56dd9507385e47a6946834",
+   "token": "0xc81f3ddb4834e7a3ee3f6ad1161db22d42ebcfcb"
+  },
+  {
+   "symbol": "ALAMO",
+   "name": "The Alamo",
+   "version": "V1",
+   "pool": "0x0369f18dcd636fcf3fdb1da8b6ced606a49b8a1d",
+   "token": "0x5e01bbc8944d3e10141b1dabc626d9d37bc9ad41"
+  },
+  {
+   "symbol": "TONI",
+   "name": "Daytona.Finance",
+   "version": "V1",
+   "pool": "0x03a2b1f04c2e3d8257b9f75bbd1fcf0e1e5156db",
+   "token": "0x9f8182ad65c53fd78bd07648a1b3ddcb675c6772"
+  },
+  {
+   "symbol": "BRK",
+   "name": "Bark",
+   "version": "V1",
+   "pool": "0x03ad94807340b9d0d877501d29933273ad751dd2",
+   "token": "0x46476cd25142a6b1ff35984dfc2562694e24271d"
+  },
+  {
+   "symbol": "OTPF",
+   "name": "One Time Pass Fake",
+   "version": "V1",
+   "pool": "0x0442e0b3bd51abb7cf8a133f8ba10630b725fed5",
+   "token": "0x3815d67214216ec3683652c6f1da4fd99f677d0b"
+  },
+  {
+   "symbol": "RAGE PUMP",
+   "name": "Rofils Revenge",
+   "version": "V1",
+   "pool": "0x08705c398afaffc04807e5335481f6feaa3682c3",
+   "token": "0xf560d4947df6a0d5b6019a3008bd54026d732785"
+  },
+  {
+   "symbol": "414r",
+   "name": "414r",
+   "version": "V1",
+   "pool": "0x0977d40deacbb83c95baf0d6bdf88b1328dabc4d",
+   "token": "0x299b107b8945cf3ac8ecd1f69dbb9204bf27fa20"
+  },
+  {
+   "symbol": "SOLA",
+   "name": "Solamente Maria",
+   "version": "V1",
+   "pool": "0x0a30a77b793f6cdb633fb18a9c7bc9ff670c87b7",
+   "token": "0x8e489d91eead60980f2909e598fb0447b9c45dbc"
+  },
+  {
+   "symbol": "LAZARx",
+   "name": "⏃⌰⟟⟒⋏ ⏁⟒☊⊑",
+   "version": "V1",
+   "pool": "0x0a8071c536803cae2ffe661a7ce400d2c417f338",
+   "token": "0x5a11993d0f8793c322054ad35fc3a11b26cd11c3"
+  },
+  {
+   "symbol": "BtcLP",
+   "name": "BtcLP",
+   "version": "V1",
+   "pool": "0x0adbea85803b6ac32160bd1145360b243ecb581d",
+   "token": "0xcd80146285ce56def3cf647e79cc3690df139cea"
+  },
+  {
+   "symbol": "TESTT",
+   "name": "testtt",
+   "version": "V1",
+   "pool": "0x0b56fa7cd703b63134f5dbbd0e08d432df351347",
+   "token": "0x4212d3d663e095f4078f1a056cdfed52b302e737"
+  },
+  {
+   "symbol": "B2B",
+   "name": "TokenB2B",
+   "version": "V1",
+   "pool": "0x0d3ce5f3c5f9a59091378db6c8e9e1716d209206",
+   "token": "0x6d2dc71afa00484c48bff8160dbddb7973c37a5e"
+  },
+  {
+   "symbol": "NUTS",
+   "name": "Secret Squirrel Society",
+   "version": "V1",
+   "pool": "0x0d586638ae6dd639203075489956e567e886fd34",
+   "token": "0x97f7259931f98cc64ebcd993fde03d71716f3e07"
+  },
+  {
+   "symbol": "DREK",
+   "name": "Blue Shrek",
+   "version": "V1",
+   "pool": "0x11f3dbed3c74ab8caaed1f0092c5784dc87fc2b7",
+   "token": "0x8519bfc8d34bcc970684ae9cb440614a1ff26b16"
+  },
+  {
+   "symbol": "BET",
+   "name": "PulseBET",
+   "version": "V2",
+   "pool": "0x12d92dbd30f6978f2a97d0760dbf779286533fb2",
+   "token": "0x6fa8480bd89ef894f3f863ab9e4512918b51af3f"
+  },
+  {
+   "symbol": "YOLO",
+   "name": "Ⰿ",
+   "version": "V1",
+   "pool": "0x137bb64a8ccb8a8fd0aad2799a234782aa684f01",
+   "token": "0xeb78056758883d2b6f91de527722a00f1ba80d67"
+  },
+  {
+   "symbol": "HTR",
+   "name": "HypeTrain",
+   "version": "V1",
+   "pool": "0x137d2630681d32573eac76b46c7dd012f665038d",
+   "token": "0x11b84e2cc863d1efa27dba8864a91db557982942"
+  },
+  {
+   "symbol": "Finvesta",
+   "name": "Finvesta",
+   "version": "V1",
+   "pool": "0x15e1b71b6ab7c9d48456e0bf035a09706470773e",
+   "token": "0x1c81b4358246d3088ab4361ab755f3d8d4dd62d2"
+  },
+  {
+   "symbol": "TEEST",
+   "name": "teest",
+   "version": "V1",
+   "pool": "0x1722eeda05f3c92e15933e7db1fd8c6fea7a4323",
+   "token": "0x70bcb9d004764c1e41e5e9433c164dd7d7f99afa"
+  },
+  {
+   "symbol": "BZO",
+   "name": "BOZO",
+   "version": "V1",
+   "pool": "0x17c01cb398c90fc3992c9525c3ed55e156cd971c",
+   "token": "0x008fc4bbb1998bfee060f780be7688f0cec66bff"
+  },
+  {
+   "symbol": "RENAI",
+   "name": "RENAISSANCE",
+   "version": "V1",
+   "pool": "0x17d2c76f6328bfb3a7ffc62a172da7296ea875dc",
+   "token": "0x29fa9d03730e5c7224a3996af870d9c07f2dd209"
+  },
+  {
+   "symbol": "Khmer",
+   "name": "PULSE alphabets",
+   "version": "V2",
+   "pool": "0x18ede6a10f4b72f079fc2cb365cd7af0266560c7",
+   "token": "0x40cd6d0f5fe4ba1b66c0d7e7ebb5cf9440c4f631"
+  },
+  {
+   "symbol": "MCT",
+   "name": "MCTolkien",
+   "version": "V1",
+   "pool": "0x197fbb4cbd329571df22e5d24c8f77f4dd555b81",
+   "token": "0x365eb1487314fcd5aeec0800e5f828606d20c661"
+  },
+  {
+   "symbol": "Faung",
+   "name": "libDynamic v1.0",
+   "version": "V1",
+   "pool": "0x19e633c57600817090e5dc1f9859a9f67b0b09b9",
+   "token": "0xa505b36154e6be8ec74be63cb5f8882eabc05374"
+  },
+  {
+   "symbol": "POO",
+   "name": "poo",
+   "version": "V2",
+   "pool": "0x19f7644879a1c5603dd3ac99fff1a02b6d17152a",
+   "token": "0xbbc67b74e5262a565436267cb878ac5320ef12c0"
+  },
+  {
+   "symbol": "MIKE",
+   "name": "Monsters INC",
+   "version": "V1",
+   "pool": "0x1a3d6b2d7f80bdce159d6f6cfb549bdf28b01327",
+   "token": "0xa8dcd0eb29f6f918289b5c14634c1b5f443af826"
+  },
+  {
+   "symbol": "XUSD",
+   "name": "XUSD Vibratile Asset",
+   "version": "V1",
+   "pool": "0x1a4a75cfa1224aba5c2cdfb17e5839581e751f07",
+   "token": "0xbbea78397d4d4590882efcc4820f03074ab2ab29"
+  },
+  {
+   "symbol": "DaiLP",
+   "name": "DaiLP",
+   "version": "V1",
+   "pool": "0x1a72cca45a8a0e2463486b92c43fde5a4f8a80e9",
+   "token": "0x6198d4e91e66508b887980a0665d49facd3cb89c"
+  },
+  {
+   "symbol": "WAR",
+   "name": "ΠΝΕΥΜΑ",
+   "version": "V1",
+   "pool": "0x1be9fdfe7b3c2dfc621af8a9be38ae7e9a72320f",
+   "token": "0x32fe87852390332daf169537f364f5642516daad"
+  },
+  {
+   "symbol": "POOCO",
+   "name": "poocoin",
+   "version": "V2",
+   "pool": "0x1c81217126d297a1d0446ea31c15286c369acaba",
+   "token": "0xf323ae23c09b54ab2a2800a618307b7e72adc112"
+  },
+  {
+   "symbol": "TruFarm",
+   "name": "TruFarm",
+   "version": "V1",
+   "pool": "0x1cc3419da2dbc8f4682c5a7e67ff3fa0e7bc21cb",
+   "token": "0xca942990ef21446db490532e66992ed1ef76a82b"
+  },
+  {
+   "symbol": "TOOT",
+   "name": "Richard FART Token",
+   "version": "V1",
+   "pool": "0x1d339dc40f255f79c627567a2e78d819526a4ff6",
+   "token": "0x9dc8a4d728d22e4dbe51b99de663b1b3c7d43694"
+  },
+  {
+   "symbol": "ALCH",
+   "name": "Alchemy",
+   "version": "V1",
+   "pool": "0x1d7340d6c0f6e085e4558eafe6ef2cc883d3cbbb",
+   "token": "0x3386c0fb5fccf2849bdaaf6a891d97f325c715e5"
+  },
+  {
+   "symbol": "GRILL",
+   "name": "TRAEGER",
+   "version": "V1",
+   "pool": "0x1d9c17a519f4388e896542334fa1259b98c5960a",
+   "token": "0x72ae7a4dcbef4bfde425c9a1811446ffcc29166e"
+  },
+  {
+   "symbol": "ATROPA",
+   "name": "Atropa",
+   "version": "V2",
+   "pool": "0x1e35690643fc4a327a17d2c8b1326882887bfb00",
+   "token": "0xcc78a0acdf847a2c1714d2a925bb4477df5d48a6"
+  },
+  {
+   "symbol": "YYANG",
+   "name": "YINYANG",
+   "version": "V1",
+   "pool": "0x1f2dd2466f871e3a2ec83d8fd3ccc7242e809b27",
+   "token": "0x95400e06c94be8178f92e4daa3eda6909db5abf4"
+  },
+  {
+   "symbol": "ZORN",
+   "name": "Zorn",
+   "version": "V1",
+   "pool": "0x1f3cdff9c521bdfd07a854a3018f450ff706a35a",
+   "token": "0xf12aa7f67bc983ecf6a027e56b1cd427c6f1208d"
+  },
+  {
+   "symbol": "POO",
+   "name": "poo",
+   "version": "V2",
+   "pool": "0x1f490f77eba24e5579e95ea969f2c0d5911c8949",
+   "token": "0x864aef514d819b58399bce0382e3e00167d10756"
+  },
+  {
+   "symbol": "GTB",
+   "name": "Go to bed",
+   "version": "V2",
+   "pool": "0x1fda073effd479febeb7f2b71a6f9945decdbabe",
+   "token": "0x8bcc7fd47257658c38beed50e4ef80ac604886d3"
+  },
+  {
+   "symbol": "HEXDC",
+   "name": "HEXDC Stablecoin",
+   "version": "V1",
+   "pool": "0x21af4e41d877818dad3fc858c3622b224e34906a",
+   "token": "0x1fe0319440a672526916c232eaee4808254bdb00"
+  },
+  {
+   "symbol": "BMW",
+   "name": "Ghost",
+   "version": "V1",
+   "pool": "0x2397f68743e8e29568723ebedbe0a96a315d7270",
+   "token": "0xb5cb1789ea07eef76506d3d7c81a5078a234b27d"
+  },
+  {
+   "symbol": "PUNK",
+   "name": "Century Means Silence",
+   "version": "V1",
+   "pool": "0x23ba7abcd2961508dca6c08d44c60488885b8840",
+   "token": "0x7614fabf7e0b0dfcc0e02a14e720677148c5141d"
+  },
+  {
+   "symbol": "WTP",
+   "name": "White Pulse",
+   "version": "V2",
+   "pool": "0x24c305337e58f635a84513005ba9f51a73c4194a",
+   "token": "0xd1b8c764e3d21e47b1dff9619dead7bd19c99c67"
+  },
+  {
+   "symbol": "WTP",
+   "name": "White Pulse",
+   "version": "V2",
+   "pool": "0x25190ec07f361765a5b0170303cb21eeda774cbf",
+   "token": "0x2e2c19204fa598981f55a4bb39274bfb01713f49"
+  },
+  {
+   "symbol": "MM28",
+   "name": "Mr Meeseeks",
+   "version": "V1",
+   "pool": "0x26cbd67e459acdac1ecc259a49183a2db2ca3cd0",
+   "token": "0x5ce290769625124e70ce10efa564d476ed7bcb38"
+  },
+  {
+   "symbol": "pmETH",
+   "name": "pegmeETH",
+   "version": "V1",
+   "pool": "0x27248fe14d66d2d9d7f01e845bb20bb58f6e2006",
+   "token": "0xce2ae727f3d020143203d7c62b024f5e79a10b7b"
+  },
+  {
+   "symbol": "FARMr",
+   "name": "FARMr",
+   "version": "V1",
+   "pool": "0x283b344270547a6c5e45d506af612f18b4bef3d3",
+   "token": "0xd5968f289ffb6eafec7c9108846e4b03a166ae80"
+  },
+  {
+   "symbol": "STU",
+   "name": "STU",
+   "version": "V1",
+   "pool": "0x284ec2a99767066155e62e13d6f92eafb96c639a",
+   "token": "0xed507a390f53f30cd6a0b995885aaafff3d9174e"
+  },
+  {
+   "symbol": "1SWAP",
+   "name": "OneSwap",
+   "version": "V1",
+   "pool": "0x296e6d5a64d8dcb63ec62dc27dfd2019fbd30226",
+   "token": "0xeb14f3192a37ad2501f3bf6627c565e6799ad661"
+  },
+  {
+   "symbol": "HAM",
+   "name": "ASTROCHIMP",
+   "version": "V1",
+   "pool": "0x2a9002d1de06c41053bfe603179a3a322fee5596",
+   "token": "0x0cf2d66cff3365af82be02ee34ec0d4e573b95d2"
+  },
+  {
+   "symbol": "SHADOW",
+   "name": "SHADOW",
+   "version": "V1",
+   "pool": "0x2ab5710529bb347a4ff8e2d8975698694c4fc909",
+   "token": "0xcc1c700b4cde776daad00132605301aeb58a91c2"
+  },
+  {
+   "symbol": "SxxX",
+   "name": "Sweet Sex",
+   "version": "V1",
+   "pool": "0x2ac35518f282f4197174b2d49067b60848524817",
+   "token": "0x41557fcafe044ae9974ccb86378f60043012f0fe"
+  },
+  {
+   "symbol": "P00P",
+   "name": "p00p",
+   "version": "V2",
+   "pool": "0x2ac8755624d03ffa2f151a4e5c1ad52d48ccfbc2",
+   "token": "0xf2907ae8a579658b1fd85dad9abdf2ab4a456dcb"
+  },
+  {
+   "symbol": "PEGD",
+   "name": "Peg Me pDAI",
+   "version": "V1",
+   "pool": "0x2afe042e0fa663dcded9e883f8b99154149ed503",
+   "token": "0x924dd489c99614b47385245df0b5250538c71406"
+  },
+  {
+   "symbol": "dGENESIS",
+   "name": "Dysnomia Genesis Rewards Token",
+   "version": "V1",
+   "pool": "0x2b934716d5e6bcfed8b4027e335913f30c50ba34",
+   "token": "0xd2a048ef4e018348eebc245a4402db7b46c8e223"
+  },
+  {
+   "symbol": "FREEDOM 777",
+   "name": "FREEDOM 777",
+   "version": "V2",
+   "pool": "0x2bd04f41d22b107aecc67e49dfcf4c20218c0874",
+   "token": "0x9c38639c3879d6ec2c0dc31456b8b435eab59177"
+  },
+  {
+   "symbol": "HEX",
+   "name": "HEX from Ethereum",
+   "version": "V1",
+   "pool": "0x2ca8dff977f436a397cd1b37ae6a2cea7561ed1f",
+   "token": "0x57fde0a71132198bbec939b98976993d8d89d225"
+  },
+  {
+   "symbol": "Wage™",
+   "name": "Wage™",
+   "version": "V1",
+   "pool": "0x2cc676e3fdeab13e2e0745d556883d76c0bef6e7",
+   "token": "0x087ecc9de616c5343e908796df73726bec5ddff5"
+  },
+  {
+   "symbol": "EXIMIA",
+   "name": "Archdiocese Of Alabama",
+   "version": "V1",
+   "pool": "0x2e647ce280d0d4b458a22db6584cdedacc36b4ff",
+   "token": "0x99717f0924f10beb9b818ae018914b94fa047fa6"
+  },
+  {
+   "symbol": "OATH",
+   "name": "Office Of Louise Glaum",
+   "version": "V1",
+   "pool": "0x2e8d6fb2038b5f9ebab161b025ed93db33a19a11",
+   "token": "0xf1026c1a67a5243903ffd11cd4e2f7e2a0571ac0"
+  },
+  {
+   "symbol": "NBA™",
+   "name": "Basketball",
+   "version": "V2",
+   "pool": "0x2f1f3e66b6d76adc2a29fc4b006ee032d0a72753",
+   "token": "0x35f525bee58624b89879cdafada040f5840d4460"
+  },
+  {
+   "symbol": "Stable-LP",
+   "name": "PulseX StableSwap LPs",
+   "version": "V1",
+   "pool": "0x2f32d9d93d105f09ed3cc2f029bbbc0bc9f23486",
+   "token": "0xc607606c0dc9b084d4e4458449963a975a762093"
+  },
+  {
+   "symbol": "CENTr",
+   "name": "CENTr",
+   "version": "V1",
+   "pool": "0x2f61ef75bb006be72fcc006d7cc2c5a756b1d955",
+   "token": "0x1ce10867a7d779cc4e1b82a5a6a9d2e3768ad0c3"
+  },
+  {
+   "symbol": "100",
+   "name": "100th",
+   "version": "V1",
+   "pool": "0x2f71d85850ae9d06d7dbd43eb7120e09ee9ec9c6",
+   "token": "0x9568c0cb9f6addebd993dec1cfef54b168f1e1ba"
+  },
+  {
+   "symbol": "CO",
+   "name": "Coexist",
+   "version": "V1",
+   "pool": "0x31d21f34c468e32273a4e3bce2f0a63f49f97b98",
+   "token": "0x640b368fa944fbc1463cbd4c41549af9e0735f1f"
+  },
+  {
+   "symbol": "WcDon",
+   "name": "WcDonalds",
+   "version": "V1",
+   "pool": "0x31f961cda2cc176aa95babbdd2c27839cb948ded",
+   "token": "0xa3c21b3a0be628f27e4617fbc2d702dd0ba24b28"
+  },
+  {
+   "symbol": "TANTR",
+   "name": "TANTRA",
+   "version": "V1",
+   "pool": "0x3215514d47147f35c765af37496c3fbaacf51a87",
+   "token": "0x1bd1a74c107f0b4ded166f167e162e0e5b710836"
+  },
+  {
+   "symbol": "$INCOGNITO",
+   "name": "$INCOGNITO",
+   "version": "V1",
+   "pool": "0x326f7e37bef85c7f74a5a2b8c10b99a47e575cda",
+   "token": "0x9b3b6b8ff7434e9ec2b6d3b032b98152ccf4d266"
+  },
+  {
+   "symbol": "MIDDLE",
+   "name": "Nakayubi",
+   "version": "V2",
+   "pool": "0x3333678f4db95319339b2a9e11fab2e50bf0d75f",
+   "token": "0x40c3a6a57f07a2f3cd8f7b1ad660e2a6c61701c5"
+  },
+  {
+   "symbol": "RH",
+   "name": "RH",
+   "version": "V1",
+   "pool": "0x33c6582a976b666e46010e78ed41b0119d33ca8c",
+   "token": "0xbe262081dbf1ac6f22069dbdcef0a985923ec497"
+  },
+  {
+   "symbol": "WETH",
+   "name": "Wrapped Ether",
+   "version": "V2",
+   "pool": "0x3541fc11534ed4a97d3bb359b9418771fb91034f",
+   "token": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+  },
+  {
+   "symbol": "PLSPUP",
+   "name": "PLSPUPPY",
+   "version": "V1",
+   "pool": "0x361d8b93f60c07f5e7c2cff45b601fab69d142ea",
+   "token": "0xe3b3f5f95d263edc6a5e3d4b7314728a390a4342"
+  },
+  {
+   "symbol": "mBNB",
+   "name": "mBNB",
+   "version": "V1",
+   "pool": "0x368170af8f5cecabdd6d61474ad60e1f85dd3ed5",
+   "token": "0xbe85caacdf811649c7d30598b2bc5674549c5bd5"
+  },
+  {
+   "symbol": "INCEPTION",
+   "name": "Believe More",
+   "version": "V2",
+   "pool": "0x3694e43286a91707e7601f255173ffa45290e71e",
+   "token": "0x307d9b126b5ba10efbc2f6e590dba91cb897c6d0"
+  },
+  {
+   "symbol": "BFT",
+   "name": "BIG FOOT",
+   "version": "V2",
+   "pool": "0x38025077778e8ad9ccd8523873b3bc3e174f5d3b",
+   "token": "0xb693ec786aad96e0ba04414661c89897aabbffa4"
+  },
+  {
+   "symbol": "BabyXMR",
+   "name": "Baby Monero",
+   "version": "V1",
+   "pool": "0x399abbf07210ef7594e2970e15d68e4610f44d07",
+   "token": "0x9ac7a010548632d9c5f854c0c83824a860eb6f0c"
+  },
+  {
+   "symbol": "Glag",
+   "name": "Glagolitic",
+   "version": "V1",
+   "pool": "0x39d109d22a446761d92197c38504b3dca6b76617",
+   "token": "0x65af8500bd32a411e4abc8d1f91d698cc9a30aed"
+  },
+  {
+   "symbol": "WATTS",
+   "name": "A Thousand Watts",
+   "version": "V2",
+   "pool": "0x3a31d7ae582ea2ccf95ecd78b13edad840a45066",
+   "token": "0x23a686611f496cca39c68c447e4d2f495ccebf27"
+  },
+  {
+   "symbol": "Rival",
+   "name": "Global Treasures",
+   "version": "V1",
+   "pool": "0x3b0b7bded9c61a050226c8cf423d4fbb9e3f707a",
+   "token": "0x76de96f6899398741f937f8b07cb358387def654"
+  },
+  {
+   "symbol": "SCFGP",
+   "name": "gopulse shitcoin",
+   "version": "V2",
+   "pool": "0x3ba7b0f504ee9eef06a362802b96628066411c42",
+   "token": "0x984d2d4a76bff25a51a55fe8729238096bed7bad"
+  },
+  {
+   "symbol": "CANASTA",
+   "name": "ᝃᝈᝐᝆ",
+   "version": "V1",
+   "pool": "0x3bc2bf6f42882a893404f486ccbb6ccff372a8e3",
+   "token": "0x8f326f4530d02c6c5bbf8acd46ddbb0391871e85"
+  },
+  {
+   "symbol": "SJL",
+   "name": "SHILA JAKZON LIE",
+   "version": "V1",
+   "pool": "0x3c1a51b15c2918044fab6403d278b83c5461d045",
+   "token": "0x2797b21626c1d40018013e778f0181c967bebb58"
+  },
+  {
+   "symbol": "STORI",
+   "name": "SATORI",
+   "version": "V1",
+   "pool": "0x3d0f413bf8f2999ccc3198160dc408e331a41f77",
+   "token": "0x67d2c95c23877ad349671943293e0ef3af7fc6ec"
+  },
+  {
+   "symbol": "A1A",
+   "name": "TokenA1A",
+   "version": "V1",
+   "pool": "0x3ebd1a1a4a17f9bc9f2708fd9c6ed2eb44f5864f",
+   "token": "0x697fc467720b2a8e1b2f7f665d0e3f28793e65e8"
+  },
+  {
+   "symbol": "IMPLS",
+   "name": "IMPLS Token",
+   "version": "V1",
+   "pool": "0x3f0eecd635b9f14b48821ed079372077c154eba5",
+   "token": "0x5f63bc3d5bd234946f18d24e98c324f629d9d60e"
+  },
+  {
+   "symbol": "PHAME",
+   "name": "PHAME",
+   "version": "V1",
+   "pool": "0x3fa1fece77e5e78808b01da4fb500d795a4922f9",
+   "token": "0x8854bc985fb5725f872c8856bea11b917caeb2fe"
+  },
+  {
+   "symbol": "RR",
+   "name": "ROFILS ROOF",
+   "version": "V1",
+   "pool": "0x3fee0c9470be9879d81daa4b42008bbdc81ca0a5",
+   "token": "0x23bbfffdfa200a237abe9e2dcf7f81ad0be08457"
+  },
+  {
+   "symbol": "TATE",
+   "name": "Tate",
+   "version": "V1",
+   "pool": "0x413fdee71c928b31b04c56318f4d4e1ba91c39fa",
+   "token": "0xa589d8868607b8d79ee4288ce192796051263b64"
+  },
+  {
+   "symbol": "SAUCE",
+   "name": "SAUCE",
+   "version": "V1",
+   "pool": "0x44611fcaef32d0202540d0100185d3ef78d5fe90",
+   "token": "0xea46dde247ad9d06d4c5feaab661bcbbd2abe41a"
+  },
+  {
+   "symbol": "CAW",
+   "name": "A Hunters Dream",
+   "version": "V1",
+   "pool": "0x45adc9c77baca21f5928464ea1c719a61931c433",
+   "token": "0xf3b9569f82b18aef890de263b84189bd33ebe452"
+  },
+  {
+   "symbol": "DHARM",
+   "name": "DHARMA",
+   "version": "V1",
+   "pool": "0x4ae5dcf60b77986e6c93d8a7926ab72de748c7ba",
+   "token": "0x0704b52496056cbe168e511f1cb0d9de049fabd8"
+  },
+  {
+   "symbol": "FRENS",
+   "name": "STRONG HANDED FRENS AND MATH",
+   "version": "V1",
+   "pool": "0x4bc16c8e203ce6ae94c3dca8e15730d205ae0264",
+   "token": "0x67e3fec6f92e1bcd82e1cd96835220ff9121595e"
+  },
+  {
+   "symbol": "Tiny",
+   "name": "Destiny",
+   "version": "V1",
+   "pool": "0x4e0f53cbdc376550adab9efbce189216906ae80c",
+   "token": "0x92a242f94db176082df4d386b366f4217ab7fafd"
+  },
+  {
+   "symbol": "vPLS",
+   "name": "Vouch Staked PLS",
+   "version": "V1",
+   "pool": "0x4ebe25c8e69792b60ebb2d65d141bd118bd927aa",
+   "token": "0x79bb3a0ee435f957ce4f54ee8c3cfadc7278da0c"
+  },
+  {
+   "symbol": "13",
+   "name": "13th",
+   "version": "V1",
+   "pool": "0x4fc2b6c86d515f841ec70fdf96d2c2b5ada4e11e",
+   "token": "0x8a5ca6eed5c9fcaf0a556404793b21dbf4131f7e"
+  },
+  {
+   "symbol": "TSI",
+   "name": "Tsi Tausi",
+   "version": "V1",
+   "pool": "0x4fd1322aa4d7c348aab8cea095d92c5f11ab7cdb",
+   "token": "0xddc84ea4f78ee73e47dd81d52a952e89734a4387"
+  },
+  {
+   "symbol": "ZION",
+   "name": "Кимкан",
+   "version": "V2",
+   "pool": "0x5037f65a908eb622d6ffad3cd9a552492caf200c",
+   "token": "0x2eac5ff91b1432827701e52cbbdad63fa0c32d0d"
+  },
+  {
+   "symbol": "HD",
+   "name": "HViid",
+   "version": "V1",
+   "pool": "0x512175cf570393a9844f832179f242399191f40b",
+   "token": "0x52d57577e8da1e70161f3718d77b61c07b192635"
+  },
+  {
+   "symbol": "Church",
+   "name": "Holy Church",
+   "version": "V1",
+   "pool": "0x515285a9a7abb06b71c3cd1571375bce1c963139",
+   "token": "0xfa341e34a986973343148cfd577049a5cb160f12"
+  },
+  {
+   "symbol": "BSV",
+   "name": "Bitcoin SV",
+   "version": "V1",
+   "pool": "0x51f0635db1ff170d40ea9317c07b830f5e304e42",
+   "token": "0xfa20cf06874ee15d5e007471968837124e43ced7"
+  },
+  {
+   "symbol": "P00",
+   "name": "p00",
+   "version": "V2",
+   "pool": "0x52bfa6760670da595a0a3313fe9d04aef27d16a8",
+   "token": "0xb15b4f8c95eb3da31d67c5f7393c641f4397b2fc"
+  },
+  {
+   "symbol": "PLST",
+   "name": "pulsetraffic",
+   "version": "V2",
+   "pool": "0x52cbd0d717330c6eab7771c99db568579cf5491b",
+   "token": "0x6663f1bc9831c09ea711486f9e3eb4dcd0effb91"
+  },
+  {
+   "symbol": "SYNTH",
+   "name": "Synth",
+   "version": "V1",
+   "pool": "0x52d531f29a7f2ab772850a7d9af90ead72da587b",
+   "token": "0xd41f3d112cb8695c7a8992e4055bd273f3ce8729"
+  },
+  {
+   "symbol": "FREE",
+   "name": "LiveFree",
+   "version": "V1",
+   "pool": "0x52de1ec142deb1e0444545280e5ed2e98768a200",
+   "token": "0x6e22dcfdf550f35b68276216bd46f51d99b77263"
+  },
+  {
+   "symbol": "Gengar",
+   "name": "Gengar ゲンガー",
+   "version": "V1",
+   "pool": "0x542234d2c468d8b77e2d3236ff11e1dc14ab6792",
+   "token": "0x2cd76ae3163b5d37a518661bca62d92b7661d86c"
+  },
+  {
+   "symbol": "IYKYK",
+   "name": "IYKYK",
+   "version": "V1",
+   "pool": "0x576edbf95dd350efe4d55a1c2d1d5b9fac5f88b0",
+   "token": "0x21113647d9d45675ff923aa371e319e58585eb51"
+  },
+  {
+   "symbol": "DBC",
+   "name": "Dudes Butts Coin",
+   "version": "V1",
+   "pool": "0x5a119472af529123c237e5abac7d541841e7f99f",
+   "token": "0x95e52a76dd42102c7a7486371f0ca8d278e9aa4c"
+  },
+  {
+   "symbol": "POOP",
+   "name": "poop",
+   "version": "V2",
+   "pool": "0x5a5ea191fb11061f1e23ce3a3f565eda1ff3a141",
+   "token": "0x701bba07f1dad48feef2e031cf2018177dd3b84c"
+  },
+  {
+   "symbol": "HexLP",
+   "name": "HexLP",
+   "version": "V1",
+   "pool": "0x5b08aa218f7bbb46c271d838a7fc735f69f74cab",
+   "token": "0xad704adf05edb9187cdcde5d29556aadaf92e2aa"
+  },
+  {
+   "symbol": "SECURITY™",
+   "name": "Sound Castle Coloring Book",
+   "version": "V2",
+   "pool": "0x5b470f8c23ff7f71dcc52f10d5a4c06447cb3e78",
+   "token": "0x2234da59c2d5edb197594c95dbba7a99bcd91230"
+  },
+  {
+   "symbol": "POOCO",
+   "name": "pooco",
+   "version": "V2",
+   "pool": "0x5c2fb0123821030f96c5bdaac6379ddfa2b77a98",
+   "token": "0xaf4fc60d89288fd1780a1bf386e1deea27843d70"
+  },
+  {
+   "symbol": "PLN",
+   "name": "PulseLN Founder Token",
+   "version": "V1",
+   "pool": "0x5d1bd7e299a9e5cf1444a69038fbb78a316f2624",
+   "token": "0xa685c45fd071df23278069db9137e124564897d0"
+  },
+  {
+   "symbol": "MOJO",
+   "name": "MOJO YETI",
+   "version": "V1",
+   "pool": "0x5d8747bab862ab3daac0b96d5d12fb28b95bce2f",
+   "token": "0xbed95dcc2b6e19f7c8022c8e71dd6602d9956310"
+  },
+  {
+   "symbol": "YESU",
+   "name": "Yeshua",
+   "version": "V1",
+   "pool": "0x5dd45beeae6367636d685b96efa5303cc7d3c3d0",
+   "token": "0xc25f3773d3402173c4c066898692b6ed30e9465f"
+  },
+  {
+   "symbol": "BABYBEAR",
+   "name": "Lil Jap Teddy Bear",
+   "version": "V1",
+   "pool": "0x5dd4bb57902c6ea439382285864af2f4379122ed",
+   "token": "0xfc1366e991749e50658760ec571a011938c5b170"
+  },
+  {
+   "symbol": "BNB",
+   "name": "BNB",
+   "version": "V2",
+   "pool": "0x5de7cc4f39eab15e97446eee43aebc31eb6b8ba5",
+   "token": "0xe8cc6cf2c6dfa716d9fc598b6ce26c2f1d10052c"
+  },
+  {
+   "symbol": "ENKI",
+   "name": "ENKI",
+   "version": "V1",
+   "pool": "0x5ec3cd1bc7b2afc4f70eddc04153bdccd2619f5a",
+   "token": "0x0bc1e003e2a3ce1428ec1c3b846e99ebc246baa7"
+  },
+  {
+   "symbol": "P0000",
+   "name": "p0000p",
+   "version": "V2",
+   "pool": "0x5f9fc1e771740569e7ac21a58f9f00590f302088",
+   "token": "0x21a7a42b96fe851c14d70935888c0ad4e9c5ff1f"
+  },
+  {
+   "symbol": "KIPPAH",
+   "name": "allKIPnoKAP",
+   "version": "V1",
+   "pool": "0x5fa8dbd5fcfc1e5adc7c7b4a853498e4e00b3779",
+   "token": "0x9830d84a35e870a9e6ea157409d22e0ff78b9a90"
+  },
+  {
+   "symbol": "SPARTA",
+   "name": "Sparta",
+   "version": "V1",
+   "pool": "0x610eea30aaa48e0acd5ddcbc2801d627f9ae2f3e",
+   "token": "0x52347c33cf6ca8d2cfb864aec5aa0184c8fd4c9b"
+  },
+  {
+   "symbol": "Banana",
+   "name": "Food Fights",
+   "version": "V1",
+   "pool": "0x621d10e304ca2f0a89919b4447bd06e806810f29",
+   "token": "0x27dd270846928b38e1e5b7e31c2c3bd275d6b525"
+  },
+  {
+   "symbol": "TESTR",
+   "name": "testR",
+   "version": "V1",
+   "pool": "0x6253bf53e8911bf88893ac0ac7b3d1014d195fe9",
+   "token": "0x1fd80629de6dd6e01dbd13834b2abd13c1ea2315"
+  },
+  {
+   "symbol": "TEST",
+   "name": "test",
+   "version": "V1",
+   "pool": "0x63c8f672f39ebc9f7f2caa3e43fe4edc10863ce4",
+   "token": "0x32aa170706b6ff611f0a740cfaec88ac2c1a8dde"
+  },
+  {
+   "symbol": "MIRROR",
+   "name": "MIRROR",
+   "version": "V1",
+   "pool": "0x64899aa0775b01462410d09869ae1daff1a3bd47",
+   "token": "0x0a2321acee7977f1665f5f72fd49b1c60154ad69"
+  },
+  {
+   "symbol": "BURNA",
+   "name": "CITY BOY",
+   "version": "V2",
+   "pool": "0x651c403483e147f1adcea275ce07474079e717cf",
+   "token": "0x7be70f2c819a22cbf0dd9e7b70b1178171531858"
+  },
+  {
+   "symbol": "TSFi",
+   "name": "TSFi",
+   "version": "V2",
+   "pool": "0x65312047aae034001ef78cbce3b1719e8450378b",
+   "token": "0x4243568fa2bbad327ee36e06c16824cad8b37819"
+  },
+  {
+   "symbol": "The 5th Column",
+   "name": "Centrifuged Hydrogen Peroxide",
+   "version": "V1",
+   "pool": "0x6537ae45d8d3833c32f5ac221b19ad50c16c4c48",
+   "token": "0x4ed2ad8a609ff412fe88113b998d6eb28a4d4542"
+  },
+  {
+   "symbol": "Rossi",
+   "name": "Rossi",
+   "version": "V1",
+   "pool": "0x65de586fd9f130c17908c6f92c2865637ed4412e",
+   "token": "0x5cd7cb48086210051284b4ebef01dfe2d50bf5ca"
+  },
+  {
+   "symbol": "EMINEM",
+   "name": "SlimShady",
+   "version": "V2",
+   "pool": "0x6630bdb596c7f100c8133289c7e1c8f992dc5845",
+   "token": "0x1f5a384b0a3d42b8d90dcc18fd0f48dfc2c085bf"
+  },
+  {
+   "symbol": "cDc",
+   "name": "Cult of the Dead Cow",
+   "version": "V1",
+   "pool": "0x665fb669b948d8a629b8ad8f5eb6019dbba0bb39",
+   "token": "0x4ec5f865f6996ac424a1740ef97b8d1c862e0988"
+  },
+  {
+   "symbol": "HeadStrong",
+   "name": "Titan Monke",
+   "version": "V2",
+   "pool": "0x6765edc0d22e3c7d02b74c954d3e5069d48b9a7e",
+   "token": "0xf81fff1bd239da045b580ddf5905ad2e7649dcd0"
+  },
+  {
+   "symbol": "EROS",
+   "name": "EROS Burn Baby Burn",
+   "version": "V1",
+   "pool": "0x696e00cac01bad3e4ec296bb896505fa58cf250b",
+   "token": "0x0f1b7cffc37547c5d189b08f255b60aa394c62cf"
+  },
+  {
+   "symbol": "BRAUN",
+   "name": "𐨗𐨁𐨞𐨐𐨮 𐨥𐨵𐨫𐨐𐨅𐨣𐨧𐨃𐨒",
+   "version": "V1",
+   "pool": "0x697f253b3a235dc64f4e51c89d062ec90b9c0c58",
+   "token": "0xd9278476796b0998b61a708921d835501d689203"
+  },
+  {
+   "symbol": "GAON",
+   "name": "Gaon",
+   "version": "V1",
+   "pool": "0x6b48b27110fdb25fe5b570714ca5e63822c2ac9b",
+   "token": "0xfe5f16cfba8ebc0e407b58662a20a144107484dc"
+  },
+  {
+   "symbol": "JESUS",
+   "name": "The Carpenters Son",
+   "version": "V1",
+   "pool": "0x6c000d7ba29ae30b13b687186402da7494e61531",
+   "token": "0x1c1785cba1e16adc14c9e59fd830106c358242cc"
+  },
+  {
+   "symbol": "SOCKS",
+   "name": "Unisocks Edition 0",
+   "version": "V1",
+   "pool": "0x6caba341e0c153e3c0c97efd2c42f580a227f41b",
+   "token": "0x23b608675a2b2fb1890d3abbd85c5775c51691d5"
+  },
+  {
+   "symbol": "LUMINA",
+   "name": "GlowingLightOfTheMoon",
+   "version": "V1",
+   "pool": "0x6d11fd3b585ae72a4705f6dfb0dc5d0c084feb6e",
+   "token": "0xfe2278e537d78d325c326dad2460efab1a08c930"
+  },
+  {
+   "symbol": "5.11.2024",
+   "name": "Member",
+   "version": "V1",
+   "pool": "0x6e9caefd66b9cb15c2f1e9b8d8e6462c547a4905",
+   "token": "0x5a0b1a5da55bf02738acab96997746d2eee45670"
+  },
+  {
+   "symbol": "DAI",
+   "name": "Dai Stablecoin",
+   "version": "V1",
+   "pool": "0x6eba28b1d9ec843aacf992f4275fa4351338e0d1",
+   "token": "0x6b175474e89094c44da98b954eedeac495271d0f"
+  },
+  {
+   "symbol": "CREEDX",
+   "name": "CREEDX",
+   "version": "V1",
+   "pool": "0x6f94f9218ab32316120b44db74f447651e733573",
+   "token": "0x4a0d4a9703da9541fb0ec01151c9141bd563706c"
+  },
+  {
+   "symbol": "povvers",
+   "name": "povvers",
+   "version": "V1",
+   "pool": "0x7115861b6a3dbac44ab2b490e333328b92e62d21",
+   "token": "0xe70691f4ace4c698219d697af968073040adff26"
+  },
+  {
+   "symbol": "GOAT",
+   "name": "Degen Protocol GOAT",
+   "version": "V1",
+   "pool": "0x72158c21b6690c3ccb002bff15e955d5ad203f24",
+   "token": "0xf5d0140b4d53c9476dc1488bc6d8597d7393f074"
+  },
+  {
+   "symbol": "PLSX",
+   "name": "PulseX",
+   "version": "V1",
+   "pool": "0x728330e3afdecb65632c3667b7bdcb8d163cb0e9",
+   "token": "0x95b303987a60c71504d99aa1b13b4da07b0790ab"
+  },
+  {
+   "symbol": "MDALA",
+   "name": "MANDALA",
+   "version": "V1",
+   "pool": "0x72c2e501c7230bf8765ceba65ae1c06ce359cc5a",
+   "token": "0x3a6c545c9e07e6d3041dc802033400f7fbf96c9a"
+  },
+  {
+   "symbol": "SIFA",
+   "name": "SIFAA BLUE",
+   "version": "V1",
+   "pool": "0x7379b7dcafae0ac75f19ee453e6ededd884d8f42",
+   "token": "0x74a1942613008aa6fec06c27f796ede6460259c1"
+  },
+  {
+   "symbol": "Genius",
+   "name": "Moron",
+   "version": "V1",
+   "pool": "0x737bffe93ada251ad18745effdfc7d49056e9e42",
+   "token": "0x36f0b182db5ff400183e205e6fbd5c7b5d437577"
+  },
+  {
+   "symbol": "SECRET",
+   "name": "Conspiracy",
+   "version": "V1",
+   "pool": "0x749525eb19f8a3c5979c05691b47a08d28178b21",
+   "token": "0x1ddacd2714590d384bdaad014c991eacbec4c9ec"
+  },
+  {
+   "symbol": "LEGAL",
+   "name": "LEGAL",
+   "version": "V1",
+   "pool": "0x75ef039f688d509f11b361fad8f45ab24df1535c",
+   "token": "0x0b1307dc5d90a0b60be18d2634843343ebc098af"
+  },
+  {
+   "symbol": "GRAND CRUS",
+   "name": "The Bradford Club",
+   "version": "V1",
+   "pool": "0x7736509b8811552c3e51e0af908951238ed4b37a",
+   "token": "0x45101a71de96219a70671b0d6975f92e99eff8a9"
+  },
+  {
+   "symbol": "$PCB",
+   "name": "PulseChain Billionaire",
+   "version": "V1",
+   "pool": "0x78307167683f948bbbc7923a3e690d13eebf2425",
+   "token": "0x803dd6953224c70d1a70f03d19815140d7bb6aa4"
+  },
+  {
+   "symbol": "PINU",
+   "name": "Pulse Inu",
+   "version": "V1",
+   "pool": "0x794fec7e3320aeaba857baea5095ab25092a7e1a",
+   "token": "0xe83034a7a78fc148c69defebd6d4c80f8bb4f710"
+  },
+  {
+   "symbol": "INCHc",
+   "name": "InchCentive",
+   "version": "V1",
+   "pool": "0x797cae4dd8b948322779ae3f5ca1b260824be432",
+   "token": "0x584c078c2bab1e1bba1c4874ca4a0dd9c51b593a"
+  },
+  {
+   "symbol": "INC",
+   "name": "Incentive",
+   "version": "V2",
+   "pool": "0x79a73ea42073e5f062bf8e225449cbe8caa589a2",
+   "token": "0x2fa878ab3f87cc1c9737fc071108f904c0b0c95d"
+  },
+  {
+   "symbol": "LOWLP",
+   "name": "Traders Dream",
+   "version": "V1",
+   "pool": "0x7bd32e8703abbb0da0399b2d94fdd76e1e89205a",
+   "token": "0xb0ac0541a7474308551f3a82ca71eae234dc3fa0"
+  },
+  {
+   "symbol": "ASPIREx",
+   "name": "ASPIREx",
+   "version": "V1",
+   "pool": "0x7cae280afd204b0095f1798ade574c7965ac0e43",
+   "token": "0xcfdc97ee862f97b5f64c813759ed3f1c7961fb52"
+  },
+  {
+   "symbol": "SSARA",
+   "name": "SAMSARA",
+   "version": "V1",
+   "pool": "0x7de6f80bef685a021e04c0212a38ca8b901835ab",
+   "token": "0xe320af6d4abedfcb1f96f156a0eb2a9b4d36e47d"
+  },
+  {
+   "symbol": "doubleDDa",
+   "name": "tits",
+   "version": "V1",
+   "pool": "0x7fbfe368a59da80bb2ff67d1476cfc3aa1cfa0f2",
+   "token": "0x4b453b926111fe9d095b3277fa2b3fbf780cc65f"
+  },
+  {
+   "symbol": "MARIA",
+   "name": "maria",
+   "version": "V2",
+   "pool": "0x80a138e8d4a56f6ba462037ef3f0f6322d8208ed",
+   "token": "0x8dd940a0437b747996bbc478fc1f4cece14a59ed"
+  },
+  {
+   "symbol": "JIRE",
+   "name": "JeHoVaH",
+   "version": "V1",
+   "pool": "0x820d228a0a0f6c59cfa7d8abfb1ae450a3081422",
+   "token": "0x2e075f1cac5487c17fb0fd18d87f4e226c7fa45f"
+  },
+  {
+   "symbol": "EURT",
+   "name": "Euro Tether",
+   "version": "V1",
+   "pool": "0x8218d7ef0863d77cc8265b0957f9a3d030c40ad3",
+   "token": "0xc581b735a1688071a1746c968e0798d642ede491"
+  },
+  {
+   "symbol": "XG",
+   "name": "XGaon",
+   "version": "V1",
+   "pool": "0x821e2232e17a3718eefdab63278e43c1fa591cb9",
+   "token": "0x068aa9362eaae9e90028f2340d0165b4a9ee8320"
+  },
+  {
+   "symbol": "SRB",
+   "name": "Serbia Strong",
+   "version": "V1",
+   "pool": "0x828b4a7cc48c1e4bebfa88a0e9be32374a3634ee",
+   "token": "0x4eaaf5f49a8f2072bd6898acc2ecda83b0735b33"
+  },
+  {
+   "symbol": "pBot",
+   "name": "Robotics Ai",
+   "version": "V1",
+   "pool": "0x83819d4b59d987860b530a98040b567cc7abd09e",
+   "token": "0x8ab9e407c6f3fd8bab67a119cfa7e3652c8b912a"
+  },
+  {
+   "symbol": "PDM",
+   "name": "Pound Da Mound",
+   "version": "V1",
+   "pool": "0x83bdb3851d869865d9532e21b4d854751d676659",
+   "token": "0xc8faf5ef79515667b445f1a0cdd56067963f6e22"
+  },
+  {
+   "symbol": "FM",
+   "name": "FingerMonkey",
+   "version": "V1",
+   "pool": "0x83e36e56606f15d21d55e9e0248f9ae475163ec5",
+   "token": "0x60dd286b42f704ab9b89bf34d53df39fb89150e6"
+  },
+  {
+   "symbol": "LCC",
+   "name": "Large Comfy Chair",
+   "version": "V1",
+   "pool": "0x8693ff4f08c37dcdb45f7a487b38e8836b32e5fd",
+   "token": "0xff3922fc24c99960c7a4319f62db23769a57dab8"
+  },
+  {
+   "symbol": "WOJK",
+   "name": "WOJAK",
+   "version": "V1",
+   "pool": "0x86f16dea14315d8174763761091b0ba38fc451a3",
+   "token": "0x701ebe03dff570e90a20ac16604ed1cd47861a84"
+  },
+  {
+   "symbol": "TIME",
+   "name": "T.I.M.E. Dividend",
+   "version": "V1",
+   "pool": "0x8745eedfc1f6de31b36a43021a4b1b4251e2dd84",
+   "token": "0xca35638a3fddd02fec597d8c1681198c06b23f58"
+  },
+  {
+   "symbol": "RH",
+   "name": "Canada RH",
+   "version": "V1",
+   "pool": "0x875a36d6917e802e9cce4ba8f9ff37e4ef2dd727",
+   "token": "0xc2228d6271ae8d0f757dbcee04d512fd5fbf0628"
+  },
+  {
+   "symbol": "mBTC",
+   "name": "mBTC",
+   "version": "V1",
+   "pool": "0x876f519c2560839f1281fefff096522a3fe5217e",
+   "token": "0xa1aed13d95c1eaf0c69a77bb339b07f382fcd7dd"
+  },
+  {
+   "symbol": "414",
+   "name": "414 Brothers",
+   "version": "V2",
+   "pool": "0x88b23388b8bbc1633903bc65349d9b879d2129d2",
+   "token": "0x9462e23acadc5aa5f43b3b67f578a847319120d0"
+  },
+  {
+   "symbol": "PENROSE",
+   "name": "The Penrose Society",
+   "version": "V1",
+   "pool": "0x88b4087d5d39cbf5f12e89158b469b39d20396fc",
+   "token": "0xe3fadebffa0e577bd36cbea1f90537e5e42f881b"
+  },
+  {
+   "symbol": "P0OP",
+   "name": "p0op",
+   "version": "V2",
+   "pool": "0x896555b4ff3cc88be3806ec26819faec8164d227",
+   "token": "0x6724fb48542909d80d17156de3c717cdcd252fd8"
+  },
+  {
+   "symbol": "mDAI",
+   "name": "mDAI",
+   "version": "V1",
+   "pool": "0x89b45137f2e6f481fad959a178cc3fbc220f4753",
+   "token": "0x0990dead50d6a9e13a7cf44d00a6020ea725e7c8"
+  },
+  {
+   "symbol": "GEISH",
+   "name": "GEISHA",
+   "version": "V1",
+   "pool": "0x8aa358240a2b7203b38dd1126f9fa4a08d2adf09",
+   "token": "0xb5c985a42c61fdf46573479832efd020e79abd8f"
+  },
+  {
+   "symbol": "MCS",
+   "name": "MCStan",
+   "version": "V1",
+   "pool": "0x8ab61cac88a41e89bc5237c9275d43194d9b8627",
+   "token": "0xc2e52a9bf08dd9d365fe4b23eb933b262f26baae"
+  },
+  {
+   "symbol": "MVP",
+   "name": "Most Valuable Printer on PulseChain",
+   "version": "V1",
+   "pool": "0x8b08476386f1997045ce6c345f0a6c8bf0e6758e",
+   "token": "0x3494505fd4e5880fab0e899454503a5b0a210a86"
+  },
+  {
+   "symbol": "EMIT",
+   "name": "EMIT",
+   "version": "V1",
+   "pool": "0x8cb6aa9c173495bd3738c7d163d6d48fd71f6bcb",
+   "token": "0x32fb5663619a657839a80133994e45c5e5cdf427"
+  },
+  {
+   "symbol": "SUBRIA",
+   "name": "Subria The Bard",
+   "version": "V1",
+   "pool": "0x8cd6c1c1f52413e9239eb9846de370d93adbaf0f",
+   "token": "0x500bf32c9b682a1da49cbc66b569bcfeb5a35700"
+  },
+  {
+   "symbol": "WWPP",
+   "name": "Worlds Worst Printer on Pulsechain",
+   "version": "V1",
+   "pool": "0x8d45561fd8241258d38a38932fe984c73af7aef5",
+   "token": "0x49c94064760febf019f3c2b0ca864febf48ef81c"
+  },
+  {
+   "symbol": "LANKERSHIM",
+   "name": "Johann Konrad Bolleter",
+   "version": "V2",
+   "pool": "0x90d43aaadfb8031d0ac04152996bb86df94a1079",
+   "token": "0xc659cc2cc464c85e9dc498a3def5dc01670c50c6"
+  },
+  {
+   "symbol": "ptest",
+   "name": "ptest",
+   "version": "V1",
+   "pool": "0x911330717feeafc65fe6107a2aff2cce8559df78",
+   "token": "0xc0df8b90e4026edf1aa65a48982bfbb3c49ed6f7"
+  },
+  {
+   "symbol": "HEX",
+   "name": "HEX",
+   "version": "V1",
+   "pool": "0x9262e55804b78fcef3d7d2e92510d0b25572fd51",
+   "token": "0x2b591e99afe9f32eaa6214f7b7629768c40eeb39"
+  },
+  {
+   "symbol": "TRSI",
+   "name": "Tristar and Red Sector Incorporated",
+   "version": "V1",
+   "pool": "0x9294e41fae21a41c67e43484bedb728bd8a14c0f",
+   "token": "0x51a7aabcca69b3c0f82b3b9ce5104fde3efaece6"
+  },
+  {
+   "symbol": "SPEED",
+   "name": "Allantoin",
+   "version": "V1",
+   "pool": "0x93aca35c534edd6452fb4f85fdbb69ad3047781c",
+   "token": "0x0d4df81c334153d54a678ad0d25c617b69414e19"
+  },
+  {
+   "symbol": "POO",
+   "name": "poo",
+   "version": "V2",
+   "pool": "0x94561d30d8524dbca44ff4bec8a21e1a8a249199",
+   "token": "0x0ebaea172b6e16f007ae71bb5b909e80abb301ac"
+  },
+  {
+   "symbol": "USDC",
+   "name": "USD Coin from Ethereum",
+   "version": "V1",
+   "pool": "0x9585b5f087750eb39c4d9ca8e8828ef3a44268c6",
+   "token": "0x15d38573d2feeb82e7ad5187ab8c1d52810b1f07"
+  },
+  {
+   "symbol": "VOID",
+   "name": "CHATLOG Void",
+   "version": "V1",
+   "pool": "0x965b0d74591bf30327075a247c47dbf487dcff08",
+   "token": "0x965b0d74591bf30327075a247c47dbf487dcff08"
+  },
+  {
+   "symbol": "POOP",
+   "name": "poop",
+   "version": "V2",
+   "pool": "0x971cb8473345cccb9f43ef95fa822ef751967227",
+   "token": "0x5de65b3dd017a814db2b7ae1cac777421ad3ab26"
+  },
+  {
+   "symbol": "PETIT CRUS",
+   "name": "The Bannatyne Club",
+   "version": "V1",
+   "pool": "0x9845b7a06a56d0c7db996d6393b85c74a7baa43f",
+   "token": "0x1f6972a02b947f959466fb16ea822f969800d144"
+  },
+  {
+   "symbol": "MSTRO",
+   "name": "MAESTRO",
+   "version": "V1",
+   "pool": "0x9a4e0447ab50eae4cf9a14b502166f3abc05be79",
+   "token": "0x242d5959672f9f73aa431b485f39aa946a82dd4d"
+  },
+  {
+   "symbol": "CAPY",
+   "name": "CAPYBARA COIN",
+   "version": "V1",
+   "pool": "0x9af965041dd2d18103892d341df5d58c794b8f22",
+   "token": "0x0d8ffa344581fa3e02e99ebb4724bfa427f9ffc3"
+  },
+  {
+   "symbol": "Wings",
+   "name": "Food Fights",
+   "version": "V1",
+   "pool": "0x9c2ebfed958b01dae4a5f8089d93b8fd55d6ae4b",
+   "token": "0x404e5c4f0fa7cc2cc2ea45190d55c39801e066cf"
+  },
+  {
+   "symbol": "666",
+   "name": "Conrad Ferdinand Meyer",
+   "version": "V2",
+   "pool": "0x9c516e47a86c56d09e55b8c717568a924531b303",
+   "token": "0xea0a3ae400b3f5657f865adeb705804c5d96294c"
+  },
+  {
+   "symbol": "BlackBullet",
+   "name": "Black Bullet",
+   "version": "V1",
+   "pool": "0x9e035166a2e449019c3723dc554d3105c8e3e58d",
+   "token": "0xa90d3be9635be8f0895f8442a1a8c99e5378ad39"
+  },
+  {
+   "symbol": "KING",
+   "name": "King",
+   "version": "V1",
+   "pool": "0xa0270f9dd8abfcf7421a5f04ff98b9f260c23aeb",
+   "token": "0x100d63a2681863c3c53f21d43d6fb3b97afc71ad"
+  },
+  {
+   "symbol": "KAO",
+   "name": "SIKAO WHITE",
+   "version": "V1",
+   "pool": "0xa0b77c2b7aae32a9dd5fd9424dd080971eea1c50",
+   "token": "0xe6e5b8ab71e5a747a609796666d0e3a0a5ec8bff"
+  },
+  {
+   "symbol": "SHIB",
+   "name": "SHIBA INU",
+   "version": "V1",
+   "pool": "0xa0d9ee8a02e566b1668caaa55590de93e726c522",
+   "token": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce"
+  },
+  {
+   "symbol": "EPIPH",
+   "name": "EPIPHANY",
+   "version": "V1",
+   "pool": "0xa0ff7713d9c15902579aba1ea2b52767bdf39198",
+   "token": "0x3ef4878344c88df86d695a6e58156f9d94a278d2"
+  },
+  {
+   "symbol": "P00",
+   "name": "p00",
+   "version": "V2",
+   "pool": "0xa22224c500b68c0e5174701265c3cc9c07177c62",
+   "token": "0x6eae789660640446687ffe1fb9546e2fcf5f2492"
+  },
+  {
+   "symbol": "SURF",
+   "name": "SURF",
+   "version": "V1",
+   "pool": "0xa4748aeb13000d5b87701ae05d98f64f964cd20d",
+   "token": "0x12828d4cda7cbfacd7586e54708a9b9674641bed"
+  },
+  {
+   "symbol": "BRADA",
+   "name": "My Brada (brother)",
+   "version": "V1",
+   "pool": "0xa53ec229d9b217d1692c57ceb597401c66bf1458",
+   "token": "0xf9b509a845b534e6203f457cfdd9a4cb609b4ddc"
+  },
+  {
+   "symbol": "GBABY",
+   "name": "In The Know",
+   "version": "V1",
+   "pool": "0xa71de2c454047c0edb397ae768a937bf6f7a4a96",
+   "token": "0x9dc72e4ad4d11841993f6c0a087f5b9fb458aa7c"
+  },
+  {
+   "symbol": "TCEND",
+   "name": "TRANSCEND",
+   "version": "V1",
+   "pool": "0xa74922f7a8c63e5201272689130d516485244175",
+   "token": "0x0f72ff84e8b57b74d4c5e915d3d3109f28045ed8"
+  },
+  {
+   "symbol": "POO",
+   "name": "poo",
+   "version": "V2",
+   "pool": "0xa8b32d493d134e57653fe52cf303983d4be63a7c",
+   "token": "0x87ec0594add629ba861f3d4d3a69dc000a9a0372"
+  },
+  {
+   "symbol": "WELT",
+   "name": "䈗",
+   "version": "V1",
+   "pool": "0xa9d8f4f88fdf77af57687767f93017aa0f3a967f",
+   "token": "0xf7ef7188ca663bab6b7b72ec5df79a048fd8ba25"
+  },
+  {
+   "symbol": "GREEN",
+   "name": "Green Candles",
+   "version": "V1",
+   "pool": "0xaad5cdd252935489dddb82bb68d17ac958be505b",
+   "token": "0xb3895fb784aeb7d5e563fd62180880f75671f3d4"
+  },
+  {
+   "symbol": "UPUP",
+   "name": "Number Go Up",
+   "version": "V1",
+   "pool": "0xabad7ca6b414b2328d675a9bb936bbc6f6e7b1c0",
+   "token": "0xa7c9e64295491b619940bc23b208c2253c6da88e"
+  },
+  {
+   "symbol": "Fosters",
+   "name": "Fosters",
+   "version": "V1",
+   "pool": "0xad18bdc8ee8166ccfc18fc629785a25e9b8f64fa",
+   "token": "0x15c009ec365d3c1fc14b4f342587be0176ae2273"
+  },
+  {
+   "symbol": "00",
+   "name": "00",
+   "version": "V2",
+   "pool": "0xaf0c603b8fef59859d00c4bbdded8b27b5ea3e17",
+   "token": "0x43795ce66e01daf29f06a1b80217baaa2bdd7f0d"
+  },
+  {
+   "symbol": "MORPH",
+   "name": "රුධිර මත්පැන්",
+   "version": "V1",
+   "pool": "0xb3f4ab14039106242a3021697365e3f8dbf4051c",
+   "token": "0xf9bc351eef0f1242953dde097c9e6e57b8ff3a42"
+  },
+  {
+   "symbol": "TgdY",
+   "name": "ThE GooD DiE YOuNG TGDY",
+   "version": "V2",
+   "pool": "0xb4a9603b2a62e5e4cc0e3e08472123521d38ebba",
+   "token": "0x38f01f61a61ef0f23ec4e4225ecdffe6c3891812"
+  },
+  {
+   "symbol": "HIDDEN",
+   "name": "VAULT",
+   "version": "V1",
+   "pool": "0xb52ed197ff8d463e827675363ba54290742d5b50",
+   "token": "0x567e98869d346c004c7262cac1111bad53403691"
+  },
+  {
+   "symbol": "NUT",
+   "name": "𐿡𐿱𐿶𐿦𐿧",
+   "version": "V1",
+   "pool": "0xb558d9c9788dea81b7831090c09811907e757f8a",
+   "token": "0x363dccbcabf8e602ba237399da4845cc45d0d68b"
+  },
+  {
+   "symbol": "Unify™",
+   "name": "Unify™",
+   "version": "V1",
+   "pool": "0xb5ed0911213a7abfe1d559a4e86fb3f5ea58b9a0",
+   "token": "0xa55067baa2b434392f9bfadc400dda7feb7e4f68"
+  },
+  {
+   "symbol": "COINBASE™",
+   "name": "COINBASE™",
+   "version": "V1",
+   "pool": "0xb6e8004115f023d247a1c46c6e2d8289c26853ca",
+   "token": "0x77fbcb73d99b190cb3760b223793e2c3cca71c88"
+  },
+  {
+   "symbol": "VATHEK",
+   "name": "Interessanti",
+   "version": "V1",
+   "pool": "0xb730d01a0816f22364e68d0cbaf7344666d3fc33",
+   "token": "0x36824a24780ccf79e973d355cd16a12279cf8700"
+  },
+  {
+   "symbol": "SMOKE",
+   "name": "pole smoker",
+   "version": "V1",
+   "pool": "0xb78eafc2e0382b4b9c4cfc73da9ac572f0998c7a",
+   "token": "0x3c4c8d58a224c9386b16c6c4d5592956b7cea6dc"
+  },
+  {
+   "symbol": "POOP",
+   "name": "poop",
+   "version": "V2",
+   "pool": "0xb7ad474bbb669effdaead2050e20937e4db5bc51",
+   "token": "0x127683a660914d50a79ef9381e5e764928387576"
+  },
+  {
+   "symbol": "pdt",
+   "name": "pdaiato",
+   "version": "V1",
+   "pool": "0xb8aac1b4c8e6444e9a14026c5b4a6f248dabd2d2",
+   "token": "0x5048ec3ef400c3dcd3eec61c1b3a6a2a32e16a44"
+  },
+  {
+   "symbol": "LAZAR",
+   "name": "⏃⌰⟟⟒⋏ ⏁⟒☊⊑",
+   "version": "V1",
+   "pool": "0xb8ed610ef082fc0f4fed29d36386891d2f996563",
+   "token": "0x52a2e002920977ed7b57c77e630e0075f0f2f7c6"
+  },
+  {
+   "symbol": "EPICURUS",
+   "name": "Lurleen Burns Wallace",
+   "version": "V1",
+   "pool": "0xb9ac456d57aaadbf36207ca63cdaad70184b201b",
+   "token": "0x210febcfd632ce314a72c4a83f416ccfa3bf847b"
+  },
+  {
+   "symbol": "PC",
+   "name": "PulseCloud",
+   "version": "V2",
+   "pool": "0xba9132304e54932e85aad087568326187d373533",
+   "token": "0xfe6bc5626f2b5504c6400f3872ca09f3a0fba086"
+  },
+  {
+   "symbol": "MAGICDINO",
+   "name": "MagicDinosaur",
+   "version": "V2",
+   "pool": "0xbaa2c506eb756cd40bba1725a0456360a0825aad",
+   "token": "0x32990fdef44d65303558945f5f33242cb4a3397c"
+  },
+  {
+   "symbol": "DTRH",
+   "name": "DoWn ThE RabbIT HoLE",
+   "version": "V2",
+   "pool": "0xbb615cc68750a4f505b2d1d30bede1527d6d17d8",
+   "token": "0x1d1ef66e0782dc09f1a4dd570d86146b315ad048"
+  },
+  {
+   "symbol": "WBTC",
+   "name": "Wrapped BTC",
+   "version": "V1",
+   "pool": "0xbc66cf658d05305c3d6a34fb6a614d0c48ffaa23",
+   "token": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599"
+  },
+  {
+   "symbol": "SALAD",
+   "name": "SALAD FINGERS",
+   "version": "V1",
+   "pool": "0xbc8f36e358b4e8a2881c1a2044c93bfbda7803fc",
+   "token": "0x7ea5b68380fe8666c20ff8c1012c06d0bfeb3e68"
+  },
+  {
+   "symbol": "X",
+   "name": "X",
+   "version": "V1",
+   "pool": "0xbe1662243c3bbd71c1d0ca6b532da7cdc8047323",
+   "token": "0xa6c4790cc7aa22ca27327cb83276f2abd687b55b"
+  },
+  {
+   "symbol": "FINFIRE",
+   "name": "FINANCE ON FIRE",
+   "version": "V1",
+   "pool": "0xbfb837f3b67fd7dce4f3f6fa432bf75bef928dff",
+   "token": "0xa86c51aa78ce5bffbb61e38a247164d598861ae4"
+  },
+  {
+   "symbol": "NEWPO",
+   "name": "newpoo",
+   "version": "V2",
+   "pool": "0xc1bc8a1fdef63f6e3b7348ba07d7037662cf0674",
+   "token": "0xbf4742c1d138663b9f3511a528d737b6db1ef7c6"
+  },
+  {
+   "symbol": "FAKE™",
+   "name": "Happy \"Julius Caesar\" Rockefeller",
+   "version": "V2",
+   "pool": "0xc207451c33410588d5169a4581c23d4eb993d44b",
+   "token": "0x33f3355727e4f00d6422bf0a7bde6036fdf48bb5"
+  },
+  {
+   "symbol": "P00P",
+   "name": "p00p",
+   "version": "V2",
+   "pool": "0xc3320d85aa30d17ec85dba1e1031f9c4c818c9c3",
+   "token": "0x88069f9acfd32d824dee7ea8704e284c13bc1cc9"
+  },
+  {
+   "symbol": "MSB",
+   "name": "My Savings Box",
+   "version": "V1",
+   "pool": "0xc3558095bc630aa44bc81aaa08ff93bddf36c078",
+   "token": "0x8cd2a18ba4c6e18e5ce43444c3d458f5ecab28eb"
+  },
+  {
+   "symbol": "VOUCH",
+   "name": "Vouch",
+   "version": "V1",
+   "pool": "0xc36c43792890baf1044bbf3017bf4d7ae2c11adf",
+   "token": "0xd34f5adc24d8cc55c1e832bdf65fffdf80d1314f"
+  },
+  {
+   "symbol": "PO0P",
+   "name": "po0p",
+   "version": "V2",
+   "pool": "0xc3abb7b6ea836057f4313aae22ab177c66a028ff",
+   "token": "0x01421a507c4d4685f53790d8855d594cde096183"
+  },
+  {
+   "symbol": "HARD",
+   "name": "DaiHard",
+   "version": "V1",
+   "pool": "0xc4149554738fa6db6e9d15f1b37e6351a1f8de72",
+   "token": "0xb6bad00525221eb28eb911a0b1162a0709b4ce57"
+  },
+  {
+   "symbol": "AOE",
+   "name": "Alone",
+   "version": "V1",
+   "pool": "0xc6cf7659806e82f309fd67bafa078b8d1c7019d3",
+   "token": "0xb0de8ffcefdc9bddc0877fb4fe9d2c041d577f15"
+  },
+  {
+   "symbol": "SLP",
+   "name": "NIAHC ESLUP",
+   "version": "V2",
+   "pool": "0xc6fcd876c1ece8d39490c32c74c648898b1f43c6",
+   "token": "0xdce74a38aee085a3586101b8ce515da38297b66d"
+  },
+  {
+   "symbol": "FSHUI",
+   "name": "FENGSHUI",
+   "version": "V1",
+   "pool": "0xc7d95f80d8df6b58bb4de8ccf613564b40b2f853",
+   "token": "0xa16e2f4a56214061a4a1e4d7865a138d505d28b1"
+  },
+  {
+   "symbol": "2CC",
+   "name": "2 Cent Club",
+   "version": "V1",
+   "pool": "0xc8881c9465559c852f623e8fd85e70c31fa64353",
+   "token": "0x6293373bf0dae2050641973d49b7b2f71adc91a1"
+  },
+  {
+   "symbol": "PLP",
+   "name": "PulseX LP",
+   "version": "V1",
+   "pool": "0xcafaa98fb21f0c07ab7db4da3aa52f42a002d2d5",
+   "token": "0x78d58247be592f3cb7b87a5650c6b466ce4a5476"
+  },
+  {
+   "symbol": "crvUSD",
+   "name": "Curve.Fi USD Stablecoin from Ethereum",
+   "version": "V1",
+   "pool": "0xcb55d6caaf82faf206d75bcfcddad774228d58be",
+   "token": "0x1681e2bf93f47569ed1a7efc0a606147ed11207c"
+  },
+  {
+   "symbol": "pTGC",
+   "name": "The Grays Currency",
+   "version": "V1",
+   "pool": "0xcc3e143edb8ba173cdaf23b7af448250f92bdba4",
+   "token": "0x94534eeee131840b1c0f61847c572228bdfdde93"
+  },
+  {
+   "symbol": "rDai",
+   "name": "rETH $Dai",
+   "version": "V1",
+   "pool": "0xcd3d67db1ca39b03b6753f80a117bca8ae5ba9a4",
+   "token": "0x6bddbcf4534f7bb0dc91ededc293f8b2197e792d"
+  },
+  {
+   "symbol": "Hundo",
+   "name": "Hundred",
+   "version": "V1",
+   "pool": "0xcdbef73e7c1d31aa97264b686469c09575565a32",
+   "token": "0xc09bb8ddba6658604bedef6c84f5778944b918aa"
+  },
+  {
+   "symbol": "STRAT",
+   "name": "Strategy",
+   "version": "V1",
+   "pool": "0xcf974cb1cc49d51d5cc9b12217ba55d5ed12da3d",
+   "token": "0xf80af527dd22ef0a855460bb454c48194d75b808"
+  },
+  {
+   "symbol": "SPX",
+   "name": "SPX6900",
+   "version": "V1",
+   "pool": "0xcfcde3c974fa51010114709908870bd948be3c13",
+   "token": "0xde33300e2ec7a5b863d39ee7ddc02e58fb021f45"
+  },
+  {
+   "symbol": "mETH",
+   "name": "mEthLab",
+   "version": "V1",
+   "pool": "0xcfe5c0a4f16b23aa3bbec995d95bbaabfee2d7e1",
+   "token": "0xd49688bdd162feac18026cea6c7546b4ead67089"
+  },
+  {
+   "symbol": "DIGr",
+   "name": "DIGr",
+   "version": "V1",
+   "pool": "0xd0bcef0334fe6db77329a09eef7ec02026308ac4",
+   "token": "0x61496615a3cc5f3bed6dad8cf3945cb6d7765f02"
+  },
+  {
+   "symbol": "YE",
+   "name": "KanyeWest",
+   "version": "V2",
+   "pool": "0xd39572f9a389f79618424b3fe6cdfb3cf131d298",
+   "token": "0x340eb5eac2ddece86bf9bb7c95d48eae175429f2"
+  },
+  {
+   "symbol": "DISCOVERY™",
+   "name": "Hammer Time",
+   "version": "V1",
+   "pool": "0xd42e96be96ac4ad02be65a46f315401a45fa609a",
+   "token": "0x0767ed257beee2f4659e31ab80aee3fd2d5cd81b"
+  },
+  {
+   "symbol": "SQP",
+   "name": "SquadUp Pulse",
+   "version": "V1",
+   "pool": "0xd568fa9364a6d5318bc798a44f39656ada0f1ccd",
+   "token": "0xf03695ac9e33b92ac1270c5e27bc16f99cdc2d09"
+  },
+  {
+   "symbol": "FSS",
+   "name": "FRESH START SHOWER",
+   "version": "V1",
+   "pool": "0xd57148373cf74e98e5b3ba68c6bca3b766f11139",
+   "token": "0x4b8da1bacdc416a1cc339f462e2de97a4d7ce891"
+  },
+  {
+   "symbol": "RWDr",
+   "name": "REWARDr",
+   "version": "V1",
+   "pool": "0xdc0d2a6ce70b8f6e6ac45e2439a82b98b2e4553b",
+   "token": "0x5b17a3d673c47c30a1e87e238dd31ad437158141"
+  },
+  {
+   "symbol": "BUZZ",
+   "name": "BUZZ",
+   "version": "V1",
+   "pool": "0xde35283095e44162bcf09a271e474ec54a364457",
+   "token": "0xd7c953110823460820c5becd487eea030177055d"
+  },
+  {
+   "symbol": "Unique",
+   "name": "Unique",
+   "version": "V1",
+   "pool": "0xdfeb35a402f3f55631ff61af009f280df7432aa1",
+   "token": "0x5ba8b0a93ac8448a2c23b9f05967d8a2c660f961"
+  },
+  {
+   "symbol": "MORE",
+   "name": "More",
+   "version": "V1",
+   "pool": "0xe0cd67759f9c73e6b8ba09de1310066e415d8054",
+   "token": "0xbeef3bb9da340ebdf0f5bae2e85368140d7d85d0"
+  },
+  {
+   "symbol": "mETH",
+   "name": "mETH",
+   "version": "V1",
+   "pool": "0xe0d421f09821e31a9ba2c18ad1ad5b3fa5173994",
+   "token": "0xf3f7301adee9d32486e86b6992d04e0e8ba7d139"
+  },
+  {
+   "symbol": "Yogi",
+   "name": "Legendary",
+   "version": "V2",
+   "pool": "0xe0f928e6206dc7df6d2966c7770b9242973faef1",
+   "token": "0x715dfbd4a6650c00725984ee2a3148dccf1a86af"
+  },
+  {
+   "symbol": "Fly",
+   "name": "Firefly",
+   "version": "V1",
+   "pool": "0xe1791c59f8ec3356a50d4466402a8cfe00db7a0f",
+   "token": "0xea2f5d1b310417c6fbf6f59e6674679c48f1de65"
+  },
+  {
+   "symbol": "bWETH",
+   "name": "Baby WETH",
+   "version": "V1",
+   "pool": "0xe373c10de1c4ace11ce7afcdf9ae0720cb519d5d",
+   "token": "0xfede210090acc84f3db9c8c7bc8ffbed544b07e4"
+  },
+  {
+   "symbol": "DOMINANCE",
+   "name": "DOMINANCE",
+   "version": "V1",
+   "pool": "0xe46f5213b59a89384bf9d34151a858241e922619",
+   "token": "0x116d162d729e27e2e1d6478f1d2a8aed9c7a2bea"
+  },
+  {
+   "symbol": "GYRE",
+   "name": "Gyre",
+   "version": "V1",
+   "pool": "0xe621fbf7c009213edc026b88000a628666f820ec",
+   "token": "0xc9ed19a34a9961990c47ff791aa2ccf7a5db96e8"
+  },
+  {
+   "symbol": "POOP",
+   "name": "poop",
+   "version": "V2",
+   "pool": "0xe7c260c0228841f767db38942b023ef970190c23",
+   "token": "0xe6d5ba3bdbe673680af8a8889729f18a4c784e1e"
+  },
+  {
+   "symbol": "USDL",
+   "name": "USDL Stablecoin",
+   "version": "V1",
+   "pool": "0xea07930d9bb9ff502816b01dee5248a15d9f1670",
+   "token": "0x0deed1486bc52aa0d3e6f8849cec5add6598a162"
+  },
+  {
+   "symbol": "BFF",
+   "name": "𑀭𑀭𑀭𑀭𑀭",
+   "version": "V1",
+   "pool": "0xea53a2a9fae77a52345f6299db2a5c1f56634d29",
+   "token": "0xe35a842eb1edca4c710b6c1b1565ce7df13f5996"
+  },
+  {
+   "symbol": "KAS",
+   "name": "Kaspa",
+   "version": "V1",
+   "pool": "0xeac66ab496797568ff74bfb4868db96a086f3aa2",
+   "token": "0x30e21047692d9e65229f845f6474da8309a4c62c"
+  },
+  {
+   "symbol": "BEAST",
+   "name": "BEAST",
+   "version": "V1",
+   "pool": "0xec636fdcbdb6349fbd05f0c3f32d38f6aa6099fb",
+   "token": "0xdc60f0ee40bed3078614be202555d2f07d38166e"
+  },
+  {
+   "symbol": "Aspire",
+   "name": "Aspire",
+   "version": "V1",
+   "pool": "0xed001e61eee8f35abfff3246deaa72abe95e6ec2",
+   "token": "0xb4b92152fbbfc9915525a52d805d248f3b43b56b"
+  },
+  {
+   "symbol": "WPLS",
+   "name": "Wrapped Pulse",
+   "version": "V1",
+   "pool": "0xed294c22afe9dd19a3af7a6c97cf463328ee790b",
+   "token": "0xa1077a294dde1b09bb078844df40758a5d0f9a27"
+  },
+  {
+   "symbol": "TEST2",
+   "name": "test2",
+   "version": "V2",
+   "pool": "0xed8a1df242a8250dabaa46d0459d3d401a537e3e",
+   "token": "0x71509ce63bd2ed0a191a2c18bb59c72c9daad943"
+  },
+  {
+   "symbol": "bSTONKS",
+   "name": "bSTONKS",
+   "version": "V1",
+   "pool": "0xee818e7ec485d6781531a1fafe5a2d4aba8aeb92",
+   "token": "0x4bf765afa14741349d013d40cbf8f3896eb14b61"
+  },
+  {
+   "symbol": "mPAXG",
+   "name": "mPAXG",
+   "version": "V1",
+   "pool": "0xee8c3093cc91ec5d13894835592850986e2c42cf",
+   "token": "0xafcaef62344c5242c20158eb7530ba4ce78de18c"
+  },
+  {
+   "symbol": "UFO",
+   "name": "UFO",
+   "version": "V1",
+   "pool": "0xee9d2d91880f803be6716d03a0c38680624ad5f7",
+   "token": "0x456548a9b56efbbd89ca0309edd17a9e20b04018"
+  },
+  {
+   "symbol": "CAIRO",
+   "name": "CAIRO",
+   "version": "V1",
+   "pool": "0xeefb839d7de12b207ae17c8d9d9850fff22d861d",
+   "token": "0xe5ab3cbeee4c50c92b3d45621820825e3610bbe3"
+  },
+  {
+   "symbol": "PLSXm",
+   "name": "plsXmas",
+   "version": "V1",
+   "pool": "0xf053e95119cf318bf0c2f8a93827038fba62e6c2",
+   "token": "0x708130c48511942b1488118bbdf5ca68f0b5c6fe"
+  },
+  {
+   "symbol": "POSH",
+   "name": "posh",
+   "version": "V2",
+   "pool": "0xf2e9fdbafae1d88592a33d22a182abc94d831803",
+   "token": "0xbfc65f2fda6efce7ca467803af5f1ebf299689ab"
+  },
+  {
+   "symbol": "Callie",
+   "name": "Callie",
+   "version": "V1",
+   "pool": "0xf3a36b63297882ef8d0dba3b93bf873b7f509c41",
+   "token": "0x8cf1a67032b61c15dded258cfe0415150446792c"
+  },
+  {
+   "symbol": "LONG",
+   "name": "LONG",
+   "version": "V2",
+   "pool": "0xf3d9c9b6b909fa923892d126aacc0bf967447ef2",
+   "token": "0xb688dd8f276b11d7238d3708aa3439b75c0416a5"
+  },
+  {
+   "symbol": "TEST",
+   "name": "tesssst",
+   "version": "V1",
+   "pool": "0xf4bccf706b734de405a02e1375fcf847e65e487c",
+   "token": "0x3dad1841997a042bba5a3feef550c2b286498857"
+  },
+  {
+   "symbol": "DANG",
+   "name": "SIDANG RED",
+   "version": "V1",
+   "pool": "0xf64c90a726bfaa9e254167ed2099584f98df7bc5",
+   "token": "0xaf1efd88115a90676f8eeef01c88b0c49f3e8e8b"
+  },
+  {
+   "symbol": "pSTONKS",
+   "name": "PennyStonks",
+   "version": "V1",
+   "pool": "0xfb1e12b9b50cb83464c1d533bc8b328ed36bdb85",
+   "token": "0xd32cb8e7e87660aa43714bb957c05c246925f898"
+  },
+  {
+   "symbol": "C3Cr",
+   "name": "C3Cr",
+   "version": "V1",
+   "pool": "0xfd8588fd2f094a3992ecb930989e4016d272fbf9",
+   "token": "0x99d6c086bf13f8dc7858629ca637fb900bb58925"
+  },
+  {
+   "symbol": "GUAC",
+   "name": "GUACAMOLE",
+   "version": "V1",
+   "pool": "0xfd925ba9471810fd4aec837c37d347885677ef2f",
+   "token": "0xf15efe7b1b9a214d6f1f2f4476070fafe9eaca73"
+  }
+ ]
+}
